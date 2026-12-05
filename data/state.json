@@ -68,12 +68,12 @@
  ],
  "lastDaily": "2026-12-05",
  "assets": {
-  "heroDark": "hero-dark-42b2eeff.svg",
-  "heroLight": "hero-light-85fa49fd.svg",
-  "phoneDark": "phone-dark-fcb5cb3a.svg",
-  "phoneLight": "phone-light-edec039f.svg",
-  "wallDark": "wall-dark-93db012c.svg",
-  "wallLight": "wall-light-2b358289.svg"
+  "heroDark": "hero-dark-b47f8ac8.svg",
+  "heroLight": "hero-light-ffabe98b.svg",
+  "phoneDark": "phone-dark-d69a4f8b.svg",
+  "phoneLight": "phone-light-cbe4a5b3.svg",
+  "wallDark": "wall-dark-5fe3439c.svg",
+  "wallLight": "wall-light-45c6b569.svg"
  },
  "modIssue": null
 }
