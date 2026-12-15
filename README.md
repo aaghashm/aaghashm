@@ -3,8 +3,8 @@
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/phone-dark-d69a4f8b.svg">
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/phone-light-cbe4a5b3.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/hero-dark-219feced.svg">
-    <img width="100%" alt="still running. a small runner on a track made of aaghashm's public repos since 19 sep 2022, with grey locked blocks for the quiet stretches. the sky follows his clock. he stops at a hurdle and says he's done. then he says jk and jumps it." src="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/hero-light-42f97040.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/hero-dark-bd483be5.svg">
+    <img width="100%" alt="still running. a small runner on a track made of aaghashm's public repos since 19 sep 2022, with grey locked blocks for the quiet stretches. the sky follows his clock. he stops at a hurdle and says he's done. then he says jk and jumps it." src="https://raw.githubusercontent.com/aaghashm/aaghashm/main/assets/hero-light-d9b1cb00.svg">
   </picture>
 </a>
 
