@@ -66,14 +66,14 @@
    "created": "2026-06-28T22:05:45Z"
   }
  ],
- "lastDaily": "2026-12-20",
+ "lastDaily": "2026-12-21",
  "assets": {
-  "heroDark": "hero-dark-20b9b7d0.svg",
-  "heroLight": "hero-light-205b5254.svg",
-  "phoneDark": "phone-dark-7ef31c91.svg",
-  "phoneLight": "phone-light-74eec8fd.svg",
-  "wallDark": "wall-dark-33ba32ee.svg",
-  "wallLight": "wall-light-c10596f4.svg"
+  "heroDark": "hero-dark-82fea315.svg",
+  "heroLight": "hero-light-65017a29.svg",
+  "phoneDark": "phone-dark-bbd6ce45.svg",
+  "phoneLight": "phone-light-bd5dd78c.svg",
+  "wallDark": "wall-dark-86842fb7.svg",
+  "wallLight": "wall-light-97957211.svg"
  },
  "modIssue": null
 }
